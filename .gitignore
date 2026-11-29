@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+results/*
+!results/.gitkeep
+labels/*_transcripts/
+*.egg-info/
+build/
+dist/
+terminal-env-lab.zip
+bootstrap.sh

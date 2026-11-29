@@ -1,0 +1,8 @@
+{
+  "id": "log_report",
+  "instruction": "`access.log` is an HTTP access log. A line is VALID iff it has exactly 5 whitespace-separated fields: a timestamp like `2026-03-01T12:00:00Z`, an HTTP method (uppercase letters only), a path starting with `/` (it may contain a `?query`), a 3-digit status code, and a latency like `123ms` (digits followed by `ms`). Every other line (blank, garbage, missing or extra fields, bad status/latency) is ignored.\n\nWrite a reusable script `report.py` so that `python3 report.py <input.log> <output.json>` writes a JSON object with exactly these keys, computed over VALID lines only:\n- `total_requests`: number of valid lines (int)\n- `error_rate`: fraction of valid lines with a 5xx status, rounded to 4 decimal places (0.0 if there are none)\n- `top_endpoints`: the 3 most frequent paths with the query string removed, as a list of objects `{\"path\": str, \"count\": int}`, sorted by count descending then path ascending\n- `p{pct}_ms`: the {pct}th percentile latency in ms (int) using the nearest-rank method: sort latencies ascending, rank = ceil({pct}/100 * n), answer = the rank-th value (1-based)\n\nThen run it to produce `report.json` from `access.log`. Your script will also be run on other logs in the same format.",
+  "timeout_s": 20,
+  "max_steps": 12,
+  "difficulty": "medium",
+  "tags": ["python", "parsing", "data"]
+}

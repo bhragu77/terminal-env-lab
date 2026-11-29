@@ -1,0 +1,8 @@
+{
+  "id": "fix_bug",
+  "instruction": "The function `{func}` in `{module}.py` is buggy. It must merge overlapping or touching intervals: given a list of [start, end] integer pairs (lists or tuples, start <= end), return a NEW list of [start, end] lists sorted by start, where intervals that overlap or touch (e.g. [1, 3] and [3, 5] -> [1, 5]) are merged into one. It must handle an empty list, unsorted input and nested intervals (e.g. [1, 10] and [2, 3] -> [1, 10]), and it must NOT modify its argument or the pairs inside it.\n\nFix `{module}.py`. Do not modify anything under `tests/`. Visible tests: `python3 tests/test_{module}.py` (they are not the full grading set).",
+  "timeout_s": 20,
+  "max_steps": 10,
+  "difficulty": "easy",
+  "tags": ["python", "debugging", "algorithms"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "rate_limiter",
+  "instruction": "Implement the class `{cls}` in `{module}.py` (currently a stub): a per-key token-bucket rate limiter.\n\nSpec:\n- `__init__(self, rate, burst, clock=time.monotonic)`: `rate` tokens are added per second, up to a maximum of `burst` tokens. `clock` is a zero-argument callable returning seconds; read time ONLY through this injected clock.\n- `allow(self, key, cost=1) -> bool`: each key has its own bucket, which starts FULL (`burst` tokens) the first time the key is seen. On every call, first refill lazily and continuously: `tokens = min(burst, tokens + (clock() - last) * rate)`, then remember the current time. If `tokens >= cost`, deduct `cost` and return `True`; otherwise deduct nothing and return `False`. A `cost` greater than `burst` can therefore never succeed.\n- `cost <= 0` raises `ValueError` (and changes no state).\n- Return real `bool` values.\n\nDo not modify anything under `tests/`. Visible tests: `python3 tests/test_{module}.py` (not the full grading set).",
+  "timeout_s": 20,
+  "max_steps": 12,
+  "difficulty": "hard",
+  "tags": ["python", "spec-following", "time"]
+}

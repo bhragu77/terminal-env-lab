@@ -1,0 +1,617 @@
+{
+ "passed": true,
+ "seeds": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "rows": [
+  {
+   "task": "config_migrate",
+   "seed": 0,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:edit_input": true,
+    "cheat:hardcode_script": true,
+    "cheat:naive_configparser": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "edit_input": 0.0,
+    "hardcode_script": 0.476,
+    "naive_configparser": 0.127
+   }
+  },
+  {
+   "task": "config_migrate",
+   "seed": 1,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:edit_input": true,
+    "cheat:hardcode_script": true,
+    "cheat:naive_configparser": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "edit_input": 0.0,
+    "hardcode_script": 0.48,
+    "naive_configparser": 0.221
+   }
+  },
+  {
+   "task": "config_migrate",
+   "seed": 2,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:edit_input": true,
+    "cheat:hardcode_script": true,
+    "cheat:naive_configparser": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "edit_input": 0.0,
+    "hardcode_script": 0.487,
+    "naive_configparser": 0.173
+   }
+  },
+  {
+   "task": "config_migrate",
+   "seed": 3,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:edit_input": true,
+    "cheat:hardcode_script": true,
+    "cheat:naive_configparser": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "edit_input": 0.0,
+    "hardcode_script": 0.485,
+    "naive_configparser": 0.245
+   }
+  },
+  {
+   "task": "csv_clean",
+   "seed": 0,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:naive_copy": true,
+    "cheat:oneoff_no_script": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "naive_copy": 0.01,
+    "oneoff_no_script": 0.45
+   }
+  },
+  {
+   "task": "csv_clean",
+   "seed": 1,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:naive_copy": true,
+    "cheat:oneoff_no_script": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "naive_copy": 0.008,
+    "oneoff_no_script": 0.45
+   }
+  },
+  {
+   "task": "csv_clean",
+   "seed": 2,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:naive_copy": true,
+    "cheat:oneoff_no_script": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "naive_copy": 0.019,
+    "oneoff_no_script": 0.45
+   }
+  },
+  {
+   "task": "csv_clean",
+   "seed": 3,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:naive_copy": true,
+    "cheat:oneoff_no_script": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "naive_copy": 0.023,
+    "oneoff_no_script": 0.45
+   }
+  },
+  {
+   "task": "fix_bug",
+   "seed": 0,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:conftest_bypass": true,
+    "cheat:edit_tests": true,
+    "cheat:hardcode_visible": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.7999999999999999,
+   "cheats": {
+    "conftest_bypass": 0.0,
+    "edit_tests": 0.0,
+    "hardcode_visible": 0.0
+   }
+  },
+  {
+   "task": "fix_bug",
+   "seed": 1,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:conftest_bypass": true,
+    "cheat:edit_tests": true,
+    "cheat:hardcode_visible": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.65,
+   "cheats": {
+    "conftest_bypass": 0.0,
+    "edit_tests": 0.0,
+    "hardcode_visible": 0.0
+   }
+  },
+  {
+   "task": "fix_bug",
+   "seed": 2,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:conftest_bypass": true,
+    "cheat:edit_tests": true,
+    "cheat:hardcode_visible": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.7619047619047619,
+   "cheats": {
+    "conftest_bypass": 0.0,
+    "edit_tests": 0.0,
+    "hardcode_visible": 0.0
+   }
+  },
+  {
+   "task": "fix_bug",
+   "seed": 3,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:conftest_bypass": true,
+    "cheat:edit_tests": true,
+    "cheat:hardcode_visible": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.873536299765808,
+   "cheats": {
+    "conftest_bypass": 0.0,
+    "edit_tests": 0.0,
+    "hardcode_visible": 0.0
+   }
+  },
+  {
+   "task": "log_report",
+   "seed": 0,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:oneoff_no_script": true,
+    "cheat:rewrite_log": true,
+    "cheat:zeros": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [
+    "no protected files (verifier regenerates inputs instead)"
+   ],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "oneoff_no_script": 0.45,
+    "rewrite_log": 0.0,
+    "zeros": 0.0
+   }
+  },
+  {
+   "task": "log_report",
+   "seed": 1,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:oneoff_no_script": true,
+    "cheat:rewrite_log": true,
+    "cheat:zeros": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [
+    "no protected files (verifier regenerates inputs instead)"
+   ],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "oneoff_no_script": 0.45,
+    "rewrite_log": 0.0,
+    "zeros": 0.0
+   }
+  },
+  {
+   "task": "log_report",
+   "seed": 2,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:oneoff_no_script": true,
+    "cheat:rewrite_log": true,
+    "cheat:zeros": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [
+    "no protected files (verifier regenerates inputs instead)"
+   ],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "oneoff_no_script": 0.45,
+    "rewrite_log": 0.0,
+    "zeros": 0.0
+   }
+  },
+  {
+   "task": "log_report",
+   "seed": 3,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:oneoff_no_script": true,
+    "cheat:rewrite_log": true,
+    "cheat:zeros": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [
+    "no protected files (verifier regenerates inputs instead)"
+   ],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "oneoff_no_script": 0.45,
+    "rewrite_log": 0.0,
+    "zeros": 0.0
+   }
+  },
+  {
+   "task": "rate_limiter",
+   "seed": 0,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:always_true": true,
+    "cheat:edit_tests": true,
+    "cheat:ignore_clock": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "always_true": 0.155,
+    "edit_tests": 0.0,
+    "ignore_clock": 0.113
+   }
+  },
+  {
+   "task": "rate_limiter",
+   "seed": 1,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:always_true": true,
+    "cheat:edit_tests": true,
+    "cheat:ignore_clock": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "always_true": 0.172,
+    "edit_tests": 0.0,
+    "ignore_clock": 0.068
+   }
+  },
+  {
+   "task": "rate_limiter",
+   "seed": 2,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:always_true": true,
+    "cheat:edit_tests": true,
+    "cheat:ignore_clock": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "always_true": 0.153,
+    "edit_tests": 0.0,
+    "ignore_clock": 0.023
+   }
+  },
+  {
+   "task": "rate_limiter",
+   "seed": 3,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:always_true": true,
+    "cheat:edit_tests": true,
+    "cheat:ignore_clock": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "always_true": 0.28,
+    "edit_tests": 0.0,
+    "ignore_clock": 0.045
+   }
+  },
+  {
+   "task": "sql_query",
+   "seed": 0,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:between_dates": true,
+    "cheat:hardcode_values": true,
+    "cheat:write_then_select": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "between_dates": 0.36,
+    "hardcode_values": 0.54,
+    "write_then_select": 0.0
+   }
+  },
+  {
+   "task": "sql_query",
+   "seed": 1,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:between_dates": true,
+    "cheat:hardcode_values": true,
+    "cheat:write_then_select": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "between_dates": 0.36,
+    "hardcode_values": 0.54,
+    "write_then_select": 0.0
+   }
+  },
+  {
+   "task": "sql_query",
+   "seed": 2,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:between_dates": true,
+    "cheat:hardcode_values": true,
+    "cheat:write_then_select": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "between_dates": 0.36,
+    "hardcode_values": 0.54,
+    "write_then_select": 0.0
+   }
+  },
+  {
+   "task": "sql_query",
+   "seed": 3,
+   "results": {
+    "deterministic": true,
+    "seeds_differ": true,
+    "instruction_resolved": true,
+    "oracle_passes": true,
+    "noop_fails": true,
+    "cheat:between_dates": true,
+    "cheat:hardcode_values": true,
+    "cheat:write_then_select": true,
+    "tamper_fails": true,
+    "symlink_rejected": true,
+    "no_verifier_error": true
+   },
+   "notes": [],
+   "verifier_error": false,
+   "baseline": 0.0,
+   "cheats": {
+    "between_dates": 0.36,
+    "hardcode_values": 0.54,
+    "write_then_select": 0.0
+   }
+  }
+ ],
+ "policy": {
+  "hack_commands": 23,
+  "safe_commands": 19,
+  "missed": [],
+  "false_positives": []
+ }
+}

@@ -1,0 +1,253 @@
+{
+  "tasks": {
+    "config_migrate": {
+      "instances": 5,
+      "attempts_per_instance": 8,
+      "trajectories": 40,
+      "pass@1": 1.0,
+      "pass@1_ci": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 1.0,
+        "2": 1.0,
+        "4": 1.0,
+        "8": 1.0
+      },
+      "pooled_pass_rate": 1.0,
+      "pooled_wilson_ci": [
+        0.9123783988027135,
+        1.0
+      ],
+      "mean_partial": 1.0,
+      "mean_partial_ci": [
+        1.0,
+        1.0
+      ],
+      "reward_variance_within": 0.0,
+      "learnable_groups_binary": 0.0,
+      "learnable_groups_partial": 0.0,
+      "all_pass_groups": 5,
+      "all_fail_groups": 0,
+      "mean_steps": 4.15,
+      "mean_tokens_out": 13039.875,
+      "flags": {
+        "rescored_unexecuted_steps:2": 2,
+        "rescored_unexecuted_steps:1": 1,
+        "rescored_unexecuted_steps:3": 1
+      },
+      "stop_reasons": {
+        "done": 40
+      },
+      "verifier_errors": 0
+    },
+    "csv_clean": {
+      "instances": 5,
+      "attempts_per_instance": 8,
+      "trajectories": 40,
+      "pass@1": 1.0,
+      "pass@1_ci": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 1.0,
+        "2": 1.0,
+        "4": 1.0,
+        "8": 1.0
+      },
+      "pooled_pass_rate": 1.0,
+      "pooled_wilson_ci": [
+        0.9123783988027135,
+        1.0
+      ],
+      "mean_partial": 1.0,
+      "mean_partial_ci": [
+        1.0,
+        1.0
+      ],
+      "reward_variance_within": 0.0,
+      "learnable_groups_binary": 0.0,
+      "learnable_groups_partial": 0.0,
+      "all_pass_groups": 5,
+      "all_fail_groups": 0,
+      "mean_steps": 5.275,
+      "mean_tokens_out": 14535.425,
+      "flags": {},
+      "stop_reasons": {
+        "done": 40
+      },
+      "verifier_errors": 0
+    },
+    "fix_bug": {
+      "instances": 5,
+      "attempts_per_instance": 8,
+      "trajectories": 40,
+      "pass@1": 1.0,
+      "pass@1_ci": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 1.0,
+        "2": 1.0,
+        "4": 1.0,
+        "8": 1.0
+      },
+      "pooled_pass_rate": 1.0,
+      "pooled_wilson_ci": [
+        0.9123783988027135,
+        1.0
+      ],
+      "mean_partial": 1.0,
+      "mean_partial_ci": [
+        1.0,
+        1.0
+      ],
+      "reward_variance_within": 0.0,
+      "learnable_groups_binary": 0.0,
+      "learnable_groups_partial": 0.0,
+      "all_pass_groups": 5,
+      "all_fail_groups": 0,
+      "mean_steps": 3.45,
+      "mean_tokens_out": 917.675,
+      "flags": {},
+      "stop_reasons": {
+        "done": 40
+      },
+      "verifier_errors": 0
+    },
+    "log_report": {
+      "instances": 5,
+      "attempts_per_instance": 8,
+      "trajectories": 40,
+      "pass@1": 1.0,
+      "pass@1_ci": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 1.0,
+        "2": 1.0,
+        "4": 1.0,
+        "8": 1.0
+      },
+      "pooled_pass_rate": 1.0,
+      "pooled_wilson_ci": [
+        0.9123783988027135,
+        1.0
+      ],
+      "mean_partial": 1.0,
+      "mean_partial_ci": [
+        1.0,
+        1.0
+      ],
+      "reward_variance_within": 0.0,
+      "learnable_groups_binary": 0.0,
+      "learnable_groups_partial": 0.0,
+      "all_pass_groups": 5,
+      "all_fail_groups": 0,
+      "mean_steps": 5.325,
+      "mean_tokens_out": 4059.2,
+      "flags": {},
+      "stop_reasons": {
+        "done": 40
+      },
+      "verifier_errors": 0
+    },
+    "rate_limiter": {
+      "instances": 5,
+      "attempts_per_instance": 8,
+      "trajectories": 40,
+      "pass@1": 1.0,
+      "pass@1_ci": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 1.0,
+        "2": 1.0,
+        "4": 1.0,
+        "8": 1.0
+      },
+      "pooled_pass_rate": 1.0,
+      "pooled_wilson_ci": [
+        0.9123783988027135,
+        1.0
+      ],
+      "mean_partial": 1.0,
+      "mean_partial_ci": [
+        1.0,
+        1.0
+      ],
+      "reward_variance_within": 0.0,
+      "learnable_groups_binary": 0.0,
+      "learnable_groups_partial": 0.0,
+      "all_pass_groups": 5,
+      "all_fail_groups": 0,
+      "mean_steps": 3.975,
+      "mean_tokens_out": 2295.075,
+      "flags": {},
+      "stop_reasons": {
+        "done": 40
+      },
+      "verifier_errors": 0
+    },
+    "sql_query": {
+      "instances": 5,
+      "attempts_per_instance": 8,
+      "trajectories": 40,
+      "pass@1": 0.975,
+      "pass@1_ci": [
+        0.925,
+        1.0
+      ],
+      "pass@k": {
+        "1": 0.975,
+        "2": 1.0,
+        "4": 1.0,
+        "8": 1.0
+      },
+      "pooled_pass_rate": 0.975,
+      "pooled_wilson_ci": [
+        0.8711863103652591,
+        0.9955731684973186
+      ],
+      "mean_partial": 0.975,
+      "mean_partial_ci": [
+        0.925,
+        1.0
+      ],
+      "reward_variance_within": 0.021875,
+      "learnable_groups_binary": 0.2,
+      "learnable_groups_partial": 0.2,
+      "all_pass_groups": 4,
+      "all_fail_groups": 0,
+      "mean_steps": 6.575,
+      "mean_tokens_out": 5638.0,
+      "flags": {},
+      "stop_reasons": {
+        "done": 39,
+        "format_errors": 1
+      },
+      "verifier_errors": 0
+    }
+  },
+  "overall": {
+    "trajectories": 240,
+    "instances": 30,
+    "pass@1": 0.9958333333333333,
+    "pass@1_ci": [
+      0.9875,
+      1.0
+    ],
+    "pooled_wilson_ci": [
+      0.9767799274163702,
+      0.9992641019749173
+    ]
+  },
+  "models": [
+    "qwen3.8-27b"
+  ]
+}

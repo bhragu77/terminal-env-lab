@@ -1,0 +1,30 @@
+{
+  "agent": "llm",
+  "model": "qwen3.8-27b",
+  "max_tokens": 8192,
+  "thinking": "model default",
+  "base_url": "http://10.141.0.2:30820/v1",
+  "temperature": 0.7,
+  "run_id": "qwen_v2",
+  "tasks": [
+    "config_migrate",
+    "csv_clean",
+    "fix_bug",
+    "log_report",
+    "rate_limiter",
+    "sql_query"
+  ],
+  "seeds": 5,
+  "attempts": 8,
+  "backend": "local",
+  "strict": true,
+  "max_steps": null,
+  "started_at": "2026-11-27T11:47:42",
+  "rescores": [
+    {
+      "at": "2026-11-29T08:04:44",
+      "changed": 4,
+      "binary_reward_flipped": 4
+    }
+  ]
+}

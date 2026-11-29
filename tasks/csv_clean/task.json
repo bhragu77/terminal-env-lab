@@ -1,0 +1,12 @@
+{
+  "id": "csv_clean",
+  "instruction": "`raw.csv` (columns `ID,Date,Amount,Category,Note`) is a messy export. Write a reusable script `clean.py` so that `python3 clean.py <in.csv> <out.csv>` writes a clean CSV, then run it to produce `clean.csv` from `raw.csv`. Do not modify `raw.csv`. Your script will also be run on other files in the same format.\n\nRules (use Python's `csv` module: fields may be quoted and contain commas or newlines):\n1. Output header is exactly `id,date,amount,category` (the Note column is dropped).\n2. Skip blank rows and rows with fewer than 4 fields. ID must be a non-negative integer after stripping spaces (leading zeros allowed, output without them); otherwise drop the row.\n3. Date: accept `YYYY-MM-DD`, `DD/MM/YYYY` (day first; day and month may be 1 or 2 digits, e.g. `7/3/2026`) and `Mon D, YYYY` (English 3-letter month, title case, e.g. `Mar 7, 2026`); output ISO `YYYY-MM-DD`. Invalid calendar dates (e.g. `31/02/2026`) or any other format drop the row.\n4. Amount: remove the currency symbols `$`, `\u20b9`, `\u20ac`, thousands commas and spaces; parentheses or a leading `-` mean negative, e.g. `($1,234.50)` -> `-1234.50` and `-\u20ac5` -> `-5.00`. Output a plain decimal with exactly 2 decimal places (use `decimal.Decimal`, ROUND_HALF_UP). Unparseable amounts drop the row.\n5. Category: strip, lowercase, and collapse internal whitespace runs to one space.\n6. Drop invalid rows FIRST, then deduplicate by id keeping the LAST remaining occurrence, then sort by id numerically.",
+  "timeout_s": 20,
+  "max_steps": 12,
+  "difficulty": "medium",
+  "tags": [
+    "python",
+    "csv",
+    "data-cleaning"
+  ]
+}
