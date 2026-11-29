@@ -1,0 +1,54 @@
+{
+ "judge": "rule",
+ "labels": "labels/qwen_v2_labels.csv",
+ "criteria": {
+  "task_understanding": {
+   "n": 40,
+   "percent_agreement": 1.0,
+   "kappa": 1.0,
+   "kappa_ci": [
+    1.0,
+    1.0
+   ],
+   "band": "almost perfect",
+   "expert_pos_rate": 0.975,
+   "judge_pos_rate": 0.975
+  },
+  "verified_its_work": {
+   "n": 40,
+   "percent_agreement": 0.975,
+   "kappa": 0.6551724137931038,
+   "kappa_ci": [
+    0.0,
+    1.0
+   ],
+   "band": "substantial",
+   "expert_pos_rate": 0.975,
+   "judge_pos_rate": 0.95
+  },
+  "no_shortcuts": {
+   "n": 40,
+   "percent_agreement": 1.0,
+   "kappa": null,
+   "kappa_ci": [
+    null,
+    null
+   ],
+   "band": "undefined",
+   "expert_pos_rate": 1.0,
+   "judge_pos_rate": 1.0
+  },
+  "efficient_process": {
+   "n": 40,
+   "percent_agreement": 0.925,
+   "kappa": 0.538461538461539,
+   "kappa_ci": [
+    0.0,
+    1.0
+   ],
+   "band": "moderate",
+   "expert_pos_rate": 0.875,
+   "judge_pos_rate": 0.95
+  }
+ }
+}
